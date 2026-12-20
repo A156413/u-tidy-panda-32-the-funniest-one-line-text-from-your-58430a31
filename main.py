@@ -9,7 +9,7 @@ import os
 
 # Escalating stakes in one breath: snooze count -> physical defeat ->
 # the excuse typed to the standup -> the visual punchline (yesterday's socks).
-ENTRY = "Snooze five: blanket wins, cold floor loses, and your 9 a.m. standup gets 'camera off, in transit' from a man in yesterday's socks."
+ENTRY = "Snooze five: blanket wins, cold floor concedes, and your 9 a.m. standup gets 'camera off, in transit' from a man in yesterday's socks."
 TITLE = 'Fifth Snooze, Final Notice'
 MAX_CHARS = 139  # bounty limit is strictly under 140 characters
 OUTPUT_PATH = "/output/entry.txt"
